@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utah FORGE 78B-32 | 3D Drilling Digital Twin + EWS</title>
+</head>
+
+<body>
+  <div id="loading">
+    <div class="loading-card">
+      <div class="spinner"></div>
+      <div id="loadingText">Starting…</div>
+      <div id="loadingError" hidden></div>
+    </div>
+  </div>
+
+  <header>
+    <div class="brand">
+      <h1>UTAH FORGE 78B-32</h1>
+      <small>3D Drilling Digital Twin · Early Warning System</small>
+    </div>
+    <div class="header-right">
+      <div id="nptChip" class="chip npt" hidden><span class="chip-dot"></span><span id="nptText">NPT</span></div>
+      <div id="statusChip" class="chip sev0"><span class="chip-dot"></span><span id="statusText">NORMAL</span></div>
+      <span class="badge">HISTORICAL REPLAY</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================= 3D STAGE ======================= -->
+    <section id="stage">
+      <canvas id="viewport"></canvas>
+
+      <div id="scene-label">
+        <b>3D WELLBORE ENVIRONMENT</b>
+        <span>Drag: orbit · Scroll: zoom · Right-drag: pan</span>
+      </div>
+
+      <div id="viewModes">
+        <button id="excavationMode" class="mode-button active">EXCAVATION VIEW</button>
+        <button id="layersMode" class="mode-button">GEOLOGICAL LAYERS</button>
+        <div class="toggles">
+          <label><input type="checkbox" id="tgMarkers" checked> EWS markers</label>
+          <label><input type="checkbox" id="tgNpt" checked> NPT episodes</label>
+          <label><input type="checkbox" id="tgWd" checked> Withdrawals</label>
+          <label><input type="checkbox" id="tgDls" checked> High-DLS rings</label>
+          <label><input type="checkbox" id="tgRuler" checked> Depth ruler</label>
+          <label><input type="checkbox" id="tgFollow"> Follow bit</label>
+        </div>
+      </div>
+
+      <div id="legend">
+        <div><i class="dot" style="background:#facc15"></i>Wellhead</div>
+        <div><i class="dot" style="background:#38bdf8"></i>Well trajectory</div>
+        <div><i class="dot" style="background:#ff6333"></i>Drill bit</div>
+        <div><i class="dot" style="background:#facc15"></i>EWS watch</div>
+        <div><i class="dot" style="background:#fb923c"></i>EWS warning / high DLS</div>
+        <div><i class="dot" style="background:#f43f5e"></i>EWS critical</div>
+        <div><i class="dot" style="background:#a78bfa;border-radius:2px;transform:rotate(45deg)"></i>Confirmed NPT (DDR)</div>
+        <div><i class="dot" style="background:#22d3ee;border-radius:0"></i>Withdrawal episode</div>
+      </div>
+
+      <button id="alertBanner" class="sev0" hidden></button>
+
+      <div id="controls">
+        <div class="ctrl-row">
+          <button id="play" class="primary">▶ Play</button>
+          <button id="prevAlert" class="secondary" title="Previous alert (P)">‹ Alert</button>
+          <button id="nextAlert" class="secondary" title="Next alert (N)">Alert ›</button>
+          <button id="reset" class="secondary">↺ Reset</button>
+          <button id="overview" class="secondary">⌖ Overview</button>
+          <button id="focusBit" class="secondary">◎ Bit</button>
+          <label class="speed">Speed
+            <select id="speed">
+              <option value="10">10 pts/s</option>
+              <option value="30">30 pts/s</option>
+              <option value="100" selected>100 pts/s</option>
+              <option value="300">300 pts/s</option>
+              <option value="1000">1,000 pts/s</option>
+              <option value="3000">3,000 pts/s</option>
+            </select>
+          </label>
+          <label class="speed"><input type="checkbox" id="skipIdle" checked> Fast-forward idle</label>
+        </div>
+        <div class="timeline-wrap">
+          <canvas id="profile"></canvas>
+          <canvas id="strip"></canvas>
+          <input id="timeline" type="range" min="0" max="100" value="0" step="1">
+        </div>
+        <div id="time">Loading…</div>
+      </div>
+    </section>
+
+    <!-- ======================= SIDE PANEL ======================= -->
+    <aside id="panel">
+      <nav class="tabs">
+        <button class="tab active" data-tab="monitor">MONITOR</button>
+        <button class="tab" data-tab="ews">EWS <span id="ewsCount" class="count">0</span></button>
+        <button class="tab" data-tab="decision">DECISION</button>
+        <button class="tab" data-tab="insights">INSIGHTS</button>
+      </nav>
+
+      <div class="pane ins" id="pane-insights"></div>
+
+      <!-- MONITOR -->
+      <div class="pane active" id="pane-monitor">
+        <div class="depth-grid">
+          <div class="metric big"><div class="metric-name">MEASURED DEPTH</div><div class="metric-value" id="md">--</div></div>
+          <div class="metric big"><div class="metric-name">TRUE VERTICAL DEPTH</div><div class="metric-value" id="tvd">--</div></div>
+        </div>
+        <div class="metric">
+          <div class="metric-name">RIG ACTIVITY <small>(inferred)</small></div>
+          <div class="metric-value" id="activity">--</div>
+        </div>
+        <div class="section-title">SENSOR MONITORING <small>last 2 h</small></div>
+        <div id="sensors"></div>
+        <div class="section-title">DATA INFORMATION</div>
+        <div class="metric"><div class="metric-name">SOURCE</div><div class="metric-value sm">Pason + official directional survey</div></div>
+        <div class="metric"><div class="metric-name">REPLAY POINTS</div><div class="metric-value sm" id="points">--</div></div>
+        <div class="metric"><div class="metric-name">VISUAL SCALE</div><div class="metric-value sm">vertical 0.08 · horizontal ×2.5 (exaggerated)</div></div>
+      </div>
+
+      <!-- EWS -->
+      <div class="pane" id="pane-ews">
+        <div class="seg"><button class="seg-btn active" data-list="ews">EWS alerts</button><button class="seg-btn" data-list="npt">Confirmed NPT</button><button class="seg-btn" data-list="wd">Withdrawals</button></div>
+        <div id="listEws">
+        <div id="ewsSummary" class="sev-summary"></div>
+        <div class="filters">
+          <select id="fSev">
+            <option value="1">All severities</option>
+            <option value="2">Warning + Critical</option>
+            <option value="3">Critical only</option>
+          </select>
+          <select id="fRule"><option value="">All rules</option></select>
+        </div>
+        <div id="eventList"></div>
+        </div>
+        <div id="listNpt" hidden>
+          <div id="nptSummary"></div>
+          <div id="nptList"></div>
+        </div>
+        <div id="listWd" hidden>
+          <div class="npt-box" style="background:#0a2630;border-color:#155e75;color:#bff3fb">9 bit-withdrawal episodes in Operation ID153 (2021-07-10 15:46–16:24), analysed in notebook 02. They precede NPT E04.<br><small>Click one to see the sensors 2 min before and 1 min after.</small></div>
+          <div id="wdList"></div>
+        </div>
+      </div>
+
+      <!-- DECISION SUPPORT -->
+      <div class="pane" id="pane-decision">
+        <div id="decision"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

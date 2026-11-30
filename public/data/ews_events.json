@@ -1,0 +1,2591 @@
+{
+ "summary": {
+  "points": 53791,
+  "points_flagged": 898,
+  "events": 135,
+  "by_rule": {
+   "SPP_SPIKE": 9,
+   "SPP_DROP": 24,
+   "OVERPULL": 4,
+   "TORQUE_SPIKE": 8,
+   "PIT_GAIN": 14,
+   "PIT_LOSS": 19,
+   "ROP_DROP": 8,
+   "DATA_QUALITY": 2,
+   "EFF_DECLINE": 21,
+   "FAST_PRECURSOR": 26
+  },
+  "by_severity": {
+   "1": 54,
+   "2": 42,
+   "3": 39
+  },
+  "samples_per_rule": {
+   "SPP_SPIKE": 74,
+   "SPP_DROP": 150,
+   "OVERPULL": 15,
+   "TORQUE_SPIKE": 30,
+   "PIT_GAIN": 161,
+   "PIT_LOSS": 214,
+   "ROP_DROP": 97,
+   "DATA_QUALITY": 25,
+   "EFF_DECLINE": 161,
+   "FAST_PRECURSOR": 40
+  }
+ },
+ "events": [
+  {
+   "rule": "DATA_QUALITY",
+   "severity": 1,
+   "start": 4,
+   "end": 12,
+   "peak": 4,
+   "duration_min": 9,
+   "md_ft": 53.3,
+   "tvd_ft": 53.3,
+   "timestamp": "2021-06-28T00:04:00",
+   "rig_state": 1,
+   "id": 1
+  },
+  {
+   "rule": "DATA_QUALITY",
+   "severity": 1,
+   "start": 25,
+   "end": 29,
+   "peak": 25,
+   "duration_min": 5,
+   "md_ft": 46.6,
+   "tvd_ft": 46.6,
+   "timestamp": "2021-06-28T00:25:00",
+   "rig_state": 4,
+   "id": 2
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 142,
+   "end": 146,
+   "peak": 142,
+   "duration_min": 5,
+   "md_ft": 175.4,
+   "tvd_ft": 175.4,
+   "timestamp": "2021-06-28T02:22:00",
+   "rig_state": 4,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 404.7,
+    "baseline": 422.8
+   },
+   "id": 3
+  },
+  {
+   "rule": "SPP_SPIKE",
+   "severity": 1,
+   "start": 153,
+   "end": 163,
+   "peak": 153,
+   "duration_min": 11,
+   "md_ft": 261.1,
+   "tvd_ft": 261.1,
+   "timestamp": "2021-06-28T02:33:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 570.4,
+    "baseline": 487.3
+   },
+   "id": 4
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 2,
+   "start": 188,
+   "end": 197,
+   "peak": 191,
+   "duration_min": 10,
+   "md_ft": 261.8,
+   "tvd_ft": 261.8,
+   "timestamp": "2021-06-28T03:11:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 368.5,
+    "baseline": 397.0
+   },
+   "id": 5
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 2667,
+   "end": 2669,
+   "peak": 2667,
+   "duration_min": 3,
+   "md_ft": 399.9,
+   "tvd_ft": 399.9,
+   "timestamp": "2021-06-29T20:27:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 432.7,
+    "baseline": 452.8
+   },
+   "id": 6
+  },
+  {
+   "rule": "OVERPULL",
+   "severity": 1,
+   "start": 3070,
+   "end": 3073,
+   "peak": 3070,
+   "duration_min": 4,
+   "md_ft": 292.2,
+   "tvd_ft": 292.2,
+   "timestamp": "2021-06-30T03:10:00",
+   "rig_state": 7,
+   "evidence": {
+    "channel": "Hook load",
+    "unit": "klbs",
+    "value": 92.4,
+    "baseline": 43.0
+   },
+   "id": 7
+  },
+  {
+   "rule": "TORQUE_SPIKE",
+   "severity": 2,
+   "start": 3111,
+   "end": 3114,
+   "peak": 3111,
+   "duration_min": 4,
+   "md_ft": 532.0,
+   "tvd_ft": 532.0,
+   "timestamp": "2021-06-30T03:51:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Rotary torque",
+    "unit": "",
+    "value": 19.6,
+    "baseline": 7.0
+   },
+   "id": 8
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 3327,
+   "end": 3330,
+   "peak": 3327,
+   "duration_min": 4,
+   "md_ft": 1484.1,
+   "tvd_ft": 1484.1,
+   "timestamp": "2021-06-30T07:27:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 396.1,
+    "baseline": 418.2
+   },
+   "id": 9
+  },
+  {
+   "rule": "SPP_SPIKE",
+   "severity": 1,
+   "start": 3361,
+   "end": 3367,
+   "peak": 3361,
+   "duration_min": 7,
+   "md_ft": 1644.0,
+   "tvd_ft": 1644.0,
+   "timestamp": "2021-06-30T08:01:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 3041.2,
+    "baseline": 2451.3
+   },
+   "id": 10
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 3374,
+   "end": 3383,
+   "peak": 3374,
+   "duration_min": 10,
+   "md_ft": 1707.4,
+   "tvd_ft": 1707.4,
+   "timestamp": "2021-06-30T08:14:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 13.6,
+    "baseline": 16.2
+   },
+   "id": 11
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 3382,
+   "end": 3386,
+   "peak": 3382,
+   "duration_min": 5,
+   "md_ft": 1760.2,
+   "tvd_ft": 1760.2,
+   "timestamp": "2021-06-30T08:22:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 410.4,
+    "baseline": 437.2
+   },
+   "id": 12
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 3,
+   "start": 3402,
+   "end": 3411,
+   "peak": 3403,
+   "duration_min": 10,
+   "md_ft": 1814.3,
+   "tvd_ft": 1814.3,
+   "timestamp": "2021-06-30T08:43:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 448.6,
+    "baseline": 398.2
+   },
+   "id": 13
+  },
+  {
+   "rule": "TORQUE_SPIKE",
+   "severity": 1,
+   "start": 3416,
+   "end": 3417,
+   "peak": 3416,
+   "duration_min": 2,
+   "md_ft": 1866.8,
+   "tvd_ft": 1866.8,
+   "timestamp": "2021-06-30T08:56:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Rotary torque",
+    "unit": "",
+    "value": 20.7,
+    "baseline": 10.9
+   },
+   "id": 14
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 3431,
+   "end": 3435,
+   "peak": 3431,
+   "duration_min": 5,
+   "md_ft": 1920.0,
+   "tvd_ft": 1920.0,
+   "timestamp": "2021-06-30T09:11:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 5.9,
+    "baseline": 8.2
+   },
+   "id": 15
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 3,
+   "start": 3440,
+   "end": 3443,
+   "peak": 3442,
+   "duration_min": 4,
+   "md_ft": 1978.8,
+   "tvd_ft": 1978.8,
+   "timestamp": "2021-06-30T09:22:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 488.5,
+    "baseline": 441.8
+   },
+   "id": 16
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 3506,
+   "end": 3506,
+   "peak": 3506,
+   "duration_min": 1,
+   "md_ft": 2123.7,
+   "tvd_ft": 2123.7,
+   "timestamp": "2021-06-30T10:26:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 79.4,
+    "baseline": 354.7
+   },
+   "id": 17
+  },
+  {
+   "rule": "TORQUE_SPIKE",
+   "severity": 3,
+   "start": 3596,
+   "end": 3606,
+   "peak": 3596,
+   "duration_min": 11,
+   "md_ft": 2303.0,
+   "tvd_ft": 2303.0,
+   "timestamp": "2021-06-30T12:09:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Rotary torque",
+    "unit": "",
+    "value": 8.7,
+    "baseline": 2.2
+   },
+   "id": 18
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 3601,
+   "end": 3607,
+   "peak": 3601,
+   "duration_min": 7,
+   "md_ft": 2320.3,
+   "tvd_ft": 2320.3,
+   "timestamp": "2021-06-30T12:14:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 42.3,
+    "baseline": 300.9
+   },
+   "id": 19
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 3,
+   "start": 3602,
+   "end": 3609,
+   "peak": 3603,
+   "duration_min": 8,
+   "md_ft": 2323.0,
+   "tvd_ft": 2323.0,
+   "timestamp": "2021-06-30T12:16:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 2.8,
+    "baseline": 6.0
+   },
+   "id": 20
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 3816,
+   "end": 3816,
+   "peak": 3816,
+   "duration_min": 1,
+   "md_ft": 2408.9,
+   "tvd_ft": 2408.9,
+   "timestamp": "2021-06-30T15:49:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 31.6,
+    "baseline": 150.7
+   },
+   "id": 21
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 3824,
+   "end": 3825,
+   "peak": 3824,
+   "duration_min": 2,
+   "md_ft": 2431.0,
+   "tvd_ft": 2431.0,
+   "timestamp": "2021-06-30T15:57:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 30.5,
+    "baseline": 208.8
+   },
+   "id": 22
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 3,
+   "start": 3825,
+   "end": 3828,
+   "peak": 3825,
+   "duration_min": 4,
+   "md_ft": 2431.5,
+   "tvd_ft": 2431.5,
+   "timestamp": "2021-06-30T15:58:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 2.8,
+    "baseline": 4.5
+   },
+   "id": 23
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 3833,
+   "end": 3833,
+   "peak": 3833,
+   "duration_min": 1,
+   "md_ft": 2450.0,
+   "tvd_ft": 2450.0,
+   "timestamp": "2021-06-30T16:06:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 29.4,
+    "baseline": 209.9
+   },
+   "id": 24
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 3,
+   "start": 3834,
+   "end": 3837,
+   "peak": 3834,
+   "duration_min": 4,
+   "md_ft": 2450.5,
+   "tvd_ft": 2450.5,
+   "timestamp": "2021-06-30T16:07:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 1.4,
+    "baseline": 3.9
+   },
+   "id": 25
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 3871,
+   "end": 3872,
+   "peak": 3871,
+   "duration_min": 2,
+   "md_ft": 2551.7,
+   "tvd_ft": 2551.7,
+   "timestamp": "2021-06-30T16:44:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 62.5,
+    "baseline": 286.9
+   },
+   "id": 26
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 3,
+   "start": 3877,
+   "end": 3888,
+   "peak": 3878,
+   "duration_min": 12,
+   "md_ft": 2555.1,
+   "tvd_ft": 2555.1,
+   "timestamp": "2021-06-30T16:51:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 2.4,
+    "baseline": 5.3
+   },
+   "id": 27
+  },
+  {
+   "rule": "ROP_DROP",
+   "severity": 2,
+   "start": 3915,
+   "end": 3928,
+   "peak": 3917,
+   "duration_min": 14,
+   "md_ft": 2599.7,
+   "tvd_ft": 2599.7,
+   "timestamp": "2021-06-30T17:30:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP",
+    "unit": "ft/hr",
+    "value": 28.5,
+    "baseline": 108.8
+   },
+   "id": 28
+  },
+  {
+   "rule": "TORQUE_SPIKE",
+   "severity": 3,
+   "start": 4627,
+   "end": 4631,
+   "peak": 4627,
+   "duration_min": 5,
+   "md_ft": 2699.3,
+   "tvd_ft": 2699.3,
+   "timestamp": "2021-07-01T05:20:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Rotary torque",
+    "unit": "",
+    "value": 7.9,
+    "baseline": 2.3
+   },
+   "id": 29
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 4654,
+   "end": 4657,
+   "peak": 4654,
+   "duration_min": 4,
+   "md_ft": 2723.3,
+   "tvd_ft": 2723.3,
+   "timestamp": "2021-07-01T05:47:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 1.0,
+    "baseline": 1.6
+   },
+   "id": 30
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 4673,
+   "end": 4673,
+   "peak": 4673,
+   "duration_min": 1,
+   "md_ft": 2743.0,
+   "tvd_ft": 2743.0,
+   "timestamp": "2021-07-01T06:06:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 24.1,
+    "baseline": 121.9
+   },
+   "id": 31
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 4708,
+   "end": 4708,
+   "peak": 4708,
+   "duration_min": 1,
+   "md_ft": 2782.4,
+   "tvd_ft": 2782.4,
+   "timestamp": "2021-07-01T06:41:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 53.8,
+    "baseline": 138.9
+   },
+   "id": 32
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 4849,
+   "end": 4852,
+   "peak": 4849,
+   "duration_min": 4,
+   "md_ft": 2846.2,
+   "tvd_ft": 2846.2,
+   "timestamp": "2021-07-01T09:02:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 0.4,
+    "baseline": 0.7
+   },
+   "id": 33
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 4866,
+   "end": 4866,
+   "peak": 4866,
+   "duration_min": 1,
+   "md_ft": 2856.3,
+   "tvd_ft": 2856.3,
+   "timestamp": "2021-07-01T09:19:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 36.7,
+    "baseline": 85.4
+   },
+   "id": 34
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 4906,
+   "end": 4911,
+   "peak": 4906,
+   "duration_min": 6,
+   "md_ft": 2877.7,
+   "tvd_ft": 2877.7,
+   "timestamp": "2021-07-01T09:59:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 0.4,
+    "baseline": 0.5
+   },
+   "id": 35
+  },
+  {
+   "rule": "OVERPULL",
+   "severity": 1,
+   "start": 5001,
+   "end": 5003,
+   "peak": 5001,
+   "duration_min": 3,
+   "md_ft": 2927.8,
+   "tvd_ft": 2927.8,
+   "timestamp": "2021-07-01T11:34:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Hook load",
+    "unit": "klbs",
+    "value": 158.7,
+    "baseline": 92.4
+   },
+   "id": 36
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 5011,
+   "end": 5012,
+   "peak": 5011,
+   "duration_min": 2,
+   "md_ft": 2931.3,
+   "tvd_ft": 2931.3,
+   "timestamp": "2021-07-01T11:44:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 14.4,
+    "baseline": 29.6
+   },
+   "id": 37
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 3,
+   "start": 5019,
+   "end": 5022,
+   "peak": 5019,
+   "duration_min": 4,
+   "md_ft": 2929.6,
+   "tvd_ft": 2929.6,
+   "timestamp": "2021-07-01T11:52:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1940.4,
+    "baseline": 3207.8
+   },
+   "id": 38
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 5075,
+   "end": 5077,
+   "peak": 5075,
+   "duration_min": 3,
+   "md_ft": 2964.7,
+   "tvd_ft": 2964.7,
+   "timestamp": "2021-07-01T12:48:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 319.3,
+    "baseline": 343.7
+   },
+   "id": 39
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 5151,
+   "end": 5151,
+   "peak": 5151,
+   "duration_min": 1,
+   "md_ft": 2999.2,
+   "tvd_ft": 2999.2,
+   "timestamp": "2021-07-01T14:04:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 16.2,
+    "baseline": 31.5
+   },
+   "id": 40
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 5180,
+   "end": 5190,
+   "peak": 5180,
+   "duration_min": 11,
+   "md_ft": 3008.1,
+   "tvd_ft": 3008.1,
+   "timestamp": "2021-07-01T14:33:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 0.2,
+    "baseline": 0.3
+   },
+   "id": 41
+  },
+  {
+   "rule": "SPP_SPIKE",
+   "severity": 3,
+   "start": 5191,
+   "end": 5192,
+   "peak": 5192,
+   "duration_min": 2,
+   "md_ft": 3008.8,
+   "tvd_ft": 3008.8,
+   "timestamp": "2021-07-01T14:45:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 3252.2,
+    "baseline": 2241.0
+   },
+   "id": 42
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 5191,
+   "end": 5192,
+   "peak": 5191,
+   "duration_min": 2,
+   "md_ft": 3008.8,
+   "tvd_ft": 3008.8,
+   "timestamp": "2021-07-01T14:44:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 6.5,
+    "baseline": 18.3
+   },
+   "id": 43
+  },
+  {
+   "rule": "ROP_DROP",
+   "severity": 2,
+   "start": 5197,
+   "end": 5204,
+   "peak": 5197,
+   "duration_min": 8,
+   "md_ft": 3008.8,
+   "tvd_ft": 3008.8,
+   "timestamp": "2021-07-01T14:50:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP",
+    "unit": "ft/hr",
+    "value": 5.7,
+    "baseline": 22.9
+   },
+   "id": 44
+  },
+  {
+   "rule": "TORQUE_SPIKE",
+   "severity": 1,
+   "start": 5205,
+   "end": 5206,
+   "peak": 5205,
+   "duration_min": 2,
+   "md_ft": 3009.9,
+   "tvd_ft": 3009.9,
+   "timestamp": "2021-07-01T14:58:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Rotary torque",
+    "unit": "",
+    "value": 22.3,
+    "baseline": 10.9
+   },
+   "id": 45
+  },
+  {
+   "rule": "TORQUE_SPIKE",
+   "severity": 2,
+   "start": 9590,
+   "end": 9591,
+   "peak": 9590,
+   "duration_min": 2,
+   "md_ft": 3017.6,
+   "tvd_ft": 3017.6,
+   "timestamp": "2021-07-04T16:08:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Rotary torque",
+    "unit": "",
+    "value": 8.4,
+    "baseline": 2.9
+   },
+   "id": 46
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 9609,
+   "end": 9609,
+   "peak": 9609,
+   "duration_min": 1,
+   "md_ft": 3045.2,
+   "tvd_ft": 3045.2,
+   "timestamp": "2021-07-04T16:27:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 83.4,
+    "baseline": 159.5
+   },
+   "id": 47
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 9661,
+   "end": 9661,
+   "peak": 9661,
+   "duration_min": 1,
+   "md_ft": 3131.2,
+   "tvd_ft": 3131.2,
+   "timestamp": "2021-07-04T17:19:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 134.1,
+    "baseline": 386.5
+   },
+   "id": 48
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 9723,
+   "end": 9724,
+   "peak": 9723,
+   "duration_min": 2,
+   "md_ft": 3230.3,
+   "tvd_ft": 3230.3,
+   "timestamp": "2021-07-04T18:21:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 59.2,
+    "baseline": 108.1
+   },
+   "id": 49
+  },
+  {
+   "rule": "ROP_DROP",
+   "severity": 2,
+   "start": 9756,
+   "end": 9763,
+   "peak": 9756,
+   "duration_min": 8,
+   "md_ft": 3265.1,
+   "tvd_ft": 3265.1,
+   "timestamp": "2021-07-04T18:54:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP",
+    "unit": "ft/hr",
+    "value": 23.1,
+    "baseline": 80.6
+   },
+   "id": 50
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 9756,
+   "end": 9756,
+   "peak": 9756,
+   "duration_min": 1,
+   "md_ft": 3265.1,
+   "tvd_ft": 3265.1,
+   "timestamp": "2021-07-04T18:54:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 13.7,
+    "baseline": 55.0
+   },
+   "id": 51
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 9854,
+   "end": 9855,
+   "peak": 9854,
+   "duration_min": 2,
+   "md_ft": 3345.7,
+   "tvd_ft": 3345.7,
+   "timestamp": "2021-07-04T20:32:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 44.1,
+    "baseline": 127.6
+   },
+   "id": 52
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 2,
+   "start": 9970,
+   "end": 9975,
+   "peak": 9970,
+   "duration_min": 6,
+   "md_ft": 3409.0,
+   "tvd_ft": 3409.0,
+   "timestamp": "2021-07-04T22:30:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1777.2,
+    "baseline": 2383.2
+   },
+   "id": 53
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 9973,
+   "end": 9981,
+   "peak": 9973,
+   "duration_min": 9,
+   "md_ft": 3411.8,
+   "tvd_ft": 3411.8,
+   "timestamp": "2021-07-04T22:33:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 0.5,
+    "baseline": 0.9
+   },
+   "id": 54
+  },
+  {
+   "rule": "SPP_SPIKE",
+   "severity": 1,
+   "start": 9995,
+   "end": 9998,
+   "peak": 9995,
+   "duration_min": 4,
+   "md_ft": 3424.1,
+   "tvd_ft": 3424.1,
+   "timestamp": "2021-07-04T22:55:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 2416.6,
+    "baseline": 2073.1
+   },
+   "id": 55
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 3,
+   "start": 10003,
+   "end": 10015,
+   "peak": 10006,
+   "duration_min": 13,
+   "md_ft": 3431.6,
+   "tvd_ft": 3431.6,
+   "timestamp": "2021-07-04T23:06:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 479.3,
+    "baseline": 430.7
+   },
+   "id": 56
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 10013,
+   "end": 10021,
+   "peak": 10013,
+   "duration_min": 9,
+   "md_ft": 3436.7,
+   "tvd_ft": 3436.7,
+   "timestamp": "2021-07-04T23:13:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 0.5,
+    "baseline": 0.8
+   },
+   "id": 57
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 10178,
+   "end": 10180,
+   "peak": 10178,
+   "duration_min": 3,
+   "md_ft": 3508.1,
+   "tvd_ft": 3508.0,
+   "timestamp": "2021-07-05T01:58:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 0.5,
+    "baseline": 0.7
+   },
+   "id": 58
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 2,
+   "start": 10262,
+   "end": 10279,
+   "peak": 10269,
+   "duration_min": 18,
+   "md_ft": 3556.1,
+   "tvd_ft": 3555.9,
+   "timestamp": "2021-07-05T03:29:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 508.3,
+    "baseline": 475.3
+   },
+   "id": 59
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 3,
+   "start": 10517,
+   "end": 10522,
+   "peak": 10517,
+   "duration_min": 6,
+   "md_ft": 3648.2,
+   "tvd_ft": 3647.8,
+   "timestamp": "2021-07-05T07:37:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1096.3,
+    "baseline": 2714.3
+   },
+   "id": 60
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 3,
+   "start": 11426,
+   "end": 11431,
+   "peak": 11426,
+   "duration_min": 6,
+   "md_ft": 3647.1,
+   "tvd_ft": 3646.7,
+   "timestamp": "2021-07-05T22:46:00",
+   "rig_state": 4,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 481.8,
+    "baseline": 562.5
+   },
+   "id": 61
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 3,
+   "start": 11523,
+   "end": 11529,
+   "peak": 11523,
+   "duration_min": 7,
+   "md_ft": 3761.2,
+   "tvd_ft": 3760.7,
+   "timestamp": "2021-07-06T00:23:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1241.7,
+    "baseline": 2460.7
+   },
+   "id": 62
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 3,
+   "start": 11590,
+   "end": 11592,
+   "peak": 11590,
+   "duration_min": 3,
+   "md_ft": 3889.6,
+   "tvd_ft": 3889.1,
+   "timestamp": "2021-07-06T01:30:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1669.0,
+    "baseline": 2507.5
+   },
+   "id": 63
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 2,
+   "start": 11605,
+   "end": 11612,
+   "peak": 11605,
+   "duration_min": 8,
+   "md_ft": 3925.1,
+   "tvd_ft": 3924.6,
+   "timestamp": "2021-07-06T01:45:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1895.2,
+    "baseline": 2470.0
+   },
+   "id": 64
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 2,
+   "start": 11671,
+   "end": 11673,
+   "peak": 11671,
+   "duration_min": 3,
+   "md_ft": 4018.3,
+   "tvd_ft": 4017.7,
+   "timestamp": "2021-07-06T02:51:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1700.5,
+    "baseline": 2395.4
+   },
+   "id": 65
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 1,
+   "start": 11691,
+   "end": 11694,
+   "peak": 11691,
+   "duration_min": 4,
+   "md_ft": 4058.5,
+   "tvd_ft": 4057.9,
+   "timestamp": "2021-07-06T03:11:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1947.6,
+    "baseline": 2397.5
+   },
+   "id": 66
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 3,
+   "start": 11759,
+   "end": 11768,
+   "peak": 11762,
+   "duration_min": 10,
+   "md_ft": 4150.6,
+   "tvd_ft": 4149.9,
+   "timestamp": "2021-07-06T04:22:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1660.8,
+    "baseline": 2388.2
+   },
+   "id": 67
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 11794,
+   "end": 11794,
+   "peak": 11794,
+   "duration_min": 1,
+   "md_ft": 4178.5,
+   "tvd_ft": 4177.8,
+   "timestamp": "2021-07-06T04:54:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 10.3,
+    "baseline": 97.9
+   },
+   "id": 68
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 3,
+   "start": 11841,
+   "end": 11843,
+   "peak": 11841,
+   "duration_min": 3,
+   "md_ft": 4239.4,
+   "tvd_ft": 4238.7,
+   "timestamp": "2021-07-06T05:41:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1594.7,
+    "baseline": 2300.4
+   },
+   "id": 69
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 3,
+   "start": 11910,
+   "end": 11921,
+   "peak": 11912,
+   "duration_min": 12,
+   "md_ft": 4349.7,
+   "tvd_ft": 4349.0,
+   "timestamp": "2021-07-06T06:52:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 433.4,
+    "baseline": 381.6
+   },
+   "id": 70
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 11924,
+   "end": 11924,
+   "peak": 11924,
+   "duration_min": 1,
+   "md_ft": 4368.4,
+   "tvd_ft": 4367.7,
+   "timestamp": "2021-07-06T07:04:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 0.4,
+    "baseline": 86.3
+   },
+   "id": 71
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 2,
+   "start": 12015,
+   "end": 12024,
+   "peak": 12016,
+   "duration_min": 10,
+   "md_ft": 4510.6,
+   "tvd_ft": 4509.9,
+   "timestamp": "2021-07-06T08:36:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 407.6,
+    "baseline": 372.7
+   },
+   "id": 72
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 12175,
+   "end": 12176,
+   "peak": 12175,
+   "duration_min": 2,
+   "md_ft": 4714.8,
+   "tvd_ft": 4714.0,
+   "timestamp": "2021-07-06T11:15:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 92.3,
+    "baseline": 172.4
+   },
+   "id": 73
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 2,
+   "start": 12222,
+   "end": 12231,
+   "peak": 12223,
+   "duration_min": 10,
+   "md_ft": 4763.8,
+   "tvd_ft": 4763.0,
+   "timestamp": "2021-07-06T12:03:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 406.7,
+    "baseline": 370.2
+   },
+   "id": 74
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 1,
+   "start": 12474,
+   "end": 12477,
+   "peak": 12474,
+   "duration_min": 4,
+   "md_ft": 5016.1,
+   "tvd_ft": 5015.2,
+   "timestamp": "2021-07-06T16:14:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 404.2,
+    "baseline": 383.2
+   },
+   "id": 75
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 12672,
+   "end": 12681,
+   "peak": 12672,
+   "duration_min": 10,
+   "md_ft": 5122.6,
+   "tvd_ft": 5121.7,
+   "timestamp": "2021-07-06T19:32:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 363.5,
+    "baseline": 382.5
+   },
+   "id": 76
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 12697,
+   "end": 12727,
+   "peak": 12697,
+   "duration_min": 31,
+   "md_ft": 5140.5,
+   "tvd_ft": 5139.6,
+   "timestamp": "2021-07-06T19:57:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 310.3,
+    "baseline": 335.8
+   },
+   "id": 77
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 3,
+   "start": 12732,
+   "end": 12747,
+   "peak": 12733,
+   "duration_min": 16,
+   "md_ft": 5171.3,
+   "tvd_ft": 5170.4,
+   "timestamp": "2021-07-06T20:33:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 306.2,
+    "baseline": 255.1
+   },
+   "id": 78
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 3,
+   "start": 12771,
+   "end": 12783,
+   "peak": 12774,
+   "duration_min": 13,
+   "md_ft": 5208.7,
+   "tvd_ft": 5207.8,
+   "timestamp": "2021-07-06T21:14:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 435.6,
+    "baseline": 383.3
+   },
+   "id": 79
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 3,
+   "start": 12796,
+   "end": 12799,
+   "peak": 12796,
+   "duration_min": 4,
+   "md_ft": 5223.4,
+   "tvd_ft": 5222.5,
+   "timestamp": "2021-07-06T21:36:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 532.4,
+    "baseline": 2385.4
+   },
+   "id": 80
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 2,
+   "start": 13197,
+   "end": 13200,
+   "peak": 13197,
+   "duration_min": 4,
+   "md_ft": 5605.6,
+   "tvd_ft": 5604.6,
+   "timestamp": "2021-07-07T04:17:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1937.3,
+    "baseline": 2720.8
+   },
+   "id": 81
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 13373,
+   "end": 13383,
+   "peak": 13373,
+   "duration_min": 11,
+   "md_ft": 5755.2,
+   "tvd_ft": 5754.1,
+   "timestamp": "2021-07-07T07:13:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 0.5,
+    "baseline": 0.8
+   },
+   "id": 82
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 18142,
+   "end": 18147,
+   "peak": 18142,
+   "duration_min": 6,
+   "md_ft": 5806.1,
+   "tvd_ft": 5805.0,
+   "timestamp": "2021-07-10T16:04:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 3.7,
+    "baseline": 87.3
+   },
+   "id": 83
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 3,
+   "start": 18149,
+   "end": 18152,
+   "peak": 18149,
+   "duration_min": 4,
+   "md_ft": 5810.8,
+   "tvd_ft": 5809.7,
+   "timestamp": "2021-07-10T16:11:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 422.9,
+    "baseline": 469.4
+   },
+   "id": 84
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 18151,
+   "end": 18156,
+   "peak": 18151,
+   "duration_min": 6,
+   "md_ft": 5813.1,
+   "tvd_ft": 5812.0,
+   "timestamp": "2021-07-10T16:13:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 1.3,
+    "baseline": 2.0
+   },
+   "id": 85
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 18160,
+   "end": 18160,
+   "peak": 18160,
+   "duration_min": 1,
+   "md_ft": 5821.1,
+   "tvd_ft": 5820.0,
+   "timestamp": "2021-07-10T16:22:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 3.9,
+    "baseline": 57.2
+   },
+   "id": 86
+  },
+  {
+   "rule": "TORQUE_SPIKE",
+   "severity": 2,
+   "start": 18843,
+   "end": 18844,
+   "peak": 18843,
+   "duration_min": 2,
+   "md_ft": 5825.8,
+   "tvd_ft": 5824.7,
+   "timestamp": "2021-07-11T03:45:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Rotary torque",
+    "unit": "",
+    "value": 20.2,
+    "baseline": 8.6
+   },
+   "id": 87
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 2,
+   "start": 19010,
+   "end": 19012,
+   "peak": 19010,
+   "duration_min": 3,
+   "md_ft": 6088.1,
+   "tvd_ft": 6086.9,
+   "timestamp": "2021-07-11T06:32:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 355.1,
+    "baseline": 397.7
+   },
+   "id": 88
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 3,
+   "start": 19390,
+   "end": 19395,
+   "peak": 19390,
+   "duration_min": 6,
+   "md_ft": 6477.0,
+   "tvd_ft": 6475.7,
+   "timestamp": "2021-07-11T12:52:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 361.3,
+    "baseline": 422.8
+   },
+   "id": 89
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 3,
+   "start": 19410,
+   "end": 19422,
+   "peak": 19410,
+   "duration_min": 13,
+   "md_ft": 6504.5,
+   "tvd_ft": 6503.2,
+   "timestamp": "2021-07-11T13:12:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 452.2,
+    "baseline": 350.4
+   },
+   "id": 90
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 2,
+   "start": 19564,
+   "end": 19566,
+   "peak": 19564,
+   "duration_min": 3,
+   "md_ft": 6670.5,
+   "tvd_ft": 6669.2,
+   "timestamp": "2021-07-11T15:46:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 472.3,
+    "baseline": 513.2
+   },
+   "id": 91
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 20631,
+   "end": 20649,
+   "peak": 20631,
+   "duration_min": 19,
+   "md_ft": 6723.4,
+   "tvd_ft": 6722.1,
+   "timestamp": "2021-07-12T09:33:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 0.6,
+    "baseline": 1.0
+   },
+   "id": 92
+  },
+  {
+   "rule": "ROP_DROP",
+   "severity": 2,
+   "start": 20644,
+   "end": 20660,
+   "peak": 20654,
+   "duration_min": 17,
+   "md_ft": 6727.6,
+   "tvd_ft": 6726.3,
+   "timestamp": "2021-07-12T09:56:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP",
+    "unit": "ft/hr",
+    "value": 6.5,
+    "baseline": 22.4
+   },
+   "id": 93
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 3,
+   "start": 20659,
+   "end": 20666,
+   "peak": 20663,
+   "duration_min": 8,
+   "md_ft": 6728.1,
+   "tvd_ft": 6726.8,
+   "timestamp": "2021-07-12T10:05:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 0.1,
+    "baseline": 0.2
+   },
+   "id": 94
+  },
+  {
+   "rule": "TORQUE_SPIKE",
+   "severity": 1,
+   "start": 23466,
+   "end": 23467,
+   "peak": 23466,
+   "duration_min": 2,
+   "md_ft": 6748.0,
+   "tvd_ft": 6746.7,
+   "timestamp": "2021-07-14T08:48:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Rotary torque",
+    "unit": "",
+    "value": 17.3,
+    "baseline": 8.7
+   },
+   "id": 95
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 23466,
+   "end": 23466,
+   "peak": 23466,
+   "duration_min": 1,
+   "md_ft": 6748.0,
+   "tvd_ft": 6746.7,
+   "timestamp": "2021-07-14T08:48:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 112.6,
+    "baseline": 244.6
+   },
+   "id": 96
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 23490,
+   "end": 23491,
+   "peak": 23490,
+   "duration_min": 2,
+   "md_ft": 6838.8,
+   "tvd_ft": 6837.5,
+   "timestamp": "2021-07-14T09:12:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 0.0,
+    "baseline": 194.8
+   },
+   "id": 97
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 2,
+   "start": 23500,
+   "end": 23503,
+   "peak": 23500,
+   "duration_min": 4,
+   "md_ft": 6837.0,
+   "tvd_ft": 6835.7,
+   "timestamp": "2021-07-14T09:22:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 2004.9,
+    "baseline": 2851.3
+   },
+   "id": 98
+  },
+  {
+   "rule": "OVERPULL",
+   "severity": 2,
+   "start": 23503,
+   "end": 23507,
+   "peak": 23503,
+   "duration_min": 5,
+   "md_ft": 6841.4,
+   "tvd_ft": 6840.1,
+   "timestamp": "2021-07-14T09:25:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Hook load",
+    "unit": "klbs",
+    "value": 227.5,
+    "baseline": 131.8
+   },
+   "id": 99
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 23504,
+   "end": 23511,
+   "peak": 23504,
+   "duration_min": 8,
+   "md_ft": 6844.1,
+   "tvd_ft": 6842.8,
+   "timestamp": "2021-07-14T09:26:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 2.4,
+    "baseline": 3.5
+   },
+   "id": 100
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 23668,
+   "end": 23682,
+   "peak": 23668,
+   "duration_min": 15,
+   "md_ft": 7085.1,
+   "tvd_ft": 7083.7,
+   "timestamp": "2021-07-14T12:10:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 354.2,
+    "baseline": 372.9
+   },
+   "id": 101
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 1,
+   "start": 23727,
+   "end": 23732,
+   "peak": 23727,
+   "duration_min": 6,
+   "md_ft": 7155.1,
+   "tvd_ft": 7153.7,
+   "timestamp": "2021-07-14T13:09:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 2139.3,
+    "baseline": 2657.8
+   },
+   "id": 102
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 23942,
+   "end": 24001,
+   "peak": 23942,
+   "duration_min": 60,
+   "md_ft": 7344.0,
+   "tvd_ft": 7342.5,
+   "timestamp": "2021-07-14T16:44:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 537.8,
+    "baseline": 557.0
+   },
+   "id": 103
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 24174,
+   "end": 24175,
+   "peak": 24174,
+   "duration_min": 2,
+   "md_ft": 7613.8,
+   "tvd_ft": 7612.3,
+   "timestamp": "2021-07-14T20:36:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 5.4,
+    "baseline": 68.1
+   },
+   "id": 104
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 3,
+   "start": 26073,
+   "end": 26075,
+   "peak": 26073,
+   "duration_min": 3,
+   "md_ft": 7072.5,
+   "tvd_ft": 7071.1,
+   "timestamp": "2021-07-16T04:15:00",
+   "rig_state": 7,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 565.2,
+    "baseline": 838.1
+   },
+   "id": 105
+  },
+  {
+   "rule": "SPP_SPIKE",
+   "severity": 1,
+   "start": 26097,
+   "end": 26098,
+   "peak": 26097,
+   "duration_min": 2,
+   "md_ft": 7006.7,
+   "tvd_ft": 7005.3,
+   "timestamp": "2021-07-16T04:39:00",
+   "rig_state": 7,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 908.7,
+    "baseline": 760.9
+   },
+   "id": 106
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 3,
+   "start": 26304,
+   "end": 26317,
+   "peak": 26307,
+   "duration_min": 14,
+   "md_ft": 7670.7,
+   "tvd_ft": 7669.2,
+   "timestamp": "2021-07-16T08:09:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 390.6,
+    "baseline": 338.1
+   },
+   "id": 107
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 2,
+   "start": 26328,
+   "end": 26331,
+   "peak": 26328,
+   "duration_min": 4,
+   "md_ft": 7707.4,
+   "tvd_ft": 7705.9,
+   "timestamp": "2021-07-16T08:30:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 2351.7,
+    "baseline": 3115.7
+   },
+   "id": 108
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 3,
+   "start": 26360,
+   "end": 26372,
+   "peak": 26364,
+   "duration_min": 13,
+   "md_ft": 7777.7,
+   "tvd_ft": 7776.1,
+   "timestamp": "2021-07-16T09:06:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 459.4,
+    "baseline": 405.2
+   },
+   "id": 109
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 2,
+   "start": 26393,
+   "end": 26395,
+   "peak": 26393,
+   "duration_min": 3,
+   "md_ft": 7812.4,
+   "tvd_ft": 7810.8,
+   "timestamp": "2021-07-16T09:35:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 461.1,
+    "baseline": 494.5
+   },
+   "id": 110
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 26422,
+   "end": 26440,
+   "peak": 26422,
+   "duration_min": 19,
+   "md_ft": 7862.5,
+   "tvd_ft": 7860.9,
+   "timestamp": "2021-07-16T10:04:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 438.7,
+    "baseline": 457.1
+   },
+   "id": 111
+  },
+  {
+   "rule": "FAST_PRECURSOR",
+   "severity": 1,
+   "start": 26494,
+   "end": 26494,
+   "peak": 26494,
+   "duration_min": 1,
+   "md_ft": 7946.5,
+   "tvd_ft": 7944.9,
+   "timestamp": "2021-07-16T11:16:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP (10 s)",
+    "unit": "ft/hr",
+    "value": 36.6,
+    "baseline": 82.7
+   },
+   "id": 112
+  },
+  {
+   "rule": "PIT_GAIN",
+   "severity": 3,
+   "start": 26516,
+   "end": 26528,
+   "peak": 26519,
+   "duration_min": 13,
+   "md_ft": 7982.2,
+   "tvd_ft": 7980.6,
+   "timestamp": "2021-07-16T11:41:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 409.6,
+    "baseline": 357.1
+   },
+   "id": 113
+  },
+  {
+   "rule": "ROP_DROP",
+   "severity": 3,
+   "start": 26617,
+   "end": 26628,
+   "peak": 26618,
+   "duration_min": 12,
+   "md_ft": 8091.4,
+   "tvd_ft": 8089.7,
+   "timestamp": "2021-07-16T13:20:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP",
+    "unit": "ft/hr",
+    "value": 3.9,
+    "baseline": 87.5
+   },
+   "id": 114
+  },
+  {
+   "rule": "ROP_DROP",
+   "severity": 3,
+   "start": 26900,
+   "end": 26907,
+   "peak": 26901,
+   "duration_min": 8,
+   "md_ft": 8378.4,
+   "tvd_ft": 8376.6,
+   "timestamp": "2021-07-16T18:03:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP",
+    "unit": "ft/hr",
+    "value": 1.2,
+    "baseline": 83.8
+   },
+   "id": 115
+  },
+  {
+   "rule": "ROP_DROP",
+   "severity": 3,
+   "start": 30245,
+   "end": 30256,
+   "peak": 30248,
+   "duration_min": 12,
+   "md_ft": 8513.4,
+   "tvd_ft": 8511.5,
+   "timestamp": "2021-07-19T01:50:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP",
+    "unit": "ft/hr",
+    "value": 5.1,
+    "baseline": 52.6
+   },
+   "id": 116
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 3,
+   "start": 30247,
+   "end": 30256,
+   "peak": 30247,
+   "duration_min": 10,
+   "md_ft": 8513.3,
+   "tvd_ft": 8511.4,
+   "timestamp": "2021-07-19T01:49:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 0.5,
+    "baseline": 2.2
+   },
+   "id": 117
+  },
+  {
+   "rule": "SPP_SPIKE",
+   "severity": 3,
+   "start": 30286,
+   "end": 30300,
+   "peak": 30287,
+   "duration_min": 15,
+   "md_ft": 8509.4,
+   "tvd_ft": 8507.5,
+   "timestamp": "2021-07-19T02:29:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1688.4,
+    "baseline": 1147.3
+   },
+   "id": 118
+  },
+  {
+   "rule": "ROP_DROP",
+   "severity": 3,
+   "start": 31877,
+   "end": 31894,
+   "peak": 31877,
+   "duration_min": 18,
+   "md_ft": 8537.2,
+   "tvd_ft": 8535.3,
+   "timestamp": "2021-07-20T04:59:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP",
+    "unit": "ft/hr",
+    "value": 5.5,
+    "baseline": 71.2
+   },
+   "id": 119
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 3,
+   "start": 31878,
+   "end": 31888,
+   "peak": 31878,
+   "duration_min": 11,
+   "md_ft": 8537.7,
+   "tvd_ft": 8535.8,
+   "timestamp": "2021-07-20T05:00:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 0.6,
+    "baseline": 2.7
+   },
+   "id": 120
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 43215,
+   "end": 43220,
+   "peak": 43215,
+   "duration_min": 6,
+   "md_ft": 8453.3,
+   "tvd_ft": 8451.5,
+   "timestamp": "2021-07-28T02:16:00",
+   "rig_state": 4,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 271.5,
+    "baseline": 297.7
+   },
+   "id": 121
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 2,
+   "start": 43247,
+   "end": 43261,
+   "peak": 43249,
+   "duration_min": 15,
+   "md_ft": 8546.8,
+   "tvd_ft": 8544.9,
+   "timestamp": "2021-07-28T02:50:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1396.0,
+    "baseline": 1786.4
+   },
+   "id": 122
+  },
+  {
+   "rule": "PIT_LOSS",
+   "severity": 1,
+   "start": 44284,
+   "end": 44305,
+   "peak": 44284,
+   "duration_min": 22,
+   "md_ft": 8519.1,
+   "tvd_ft": 8517.2,
+   "timestamp": "2021-07-28T20:05:00",
+   "rig_state": 4,
+   "evidence": {
+    "channel": "Pit volume",
+    "unit": "bbl",
+    "value": 370.9,
+    "baseline": 392.8
+   },
+   "id": 123
+  },
+  {
+   "rule": "SPP_SPIKE",
+   "severity": 2,
+   "start": 44293,
+   "end": 44307,
+   "peak": 44294,
+   "duration_min": 15,
+   "md_ft": 8560.7,
+   "tvd_ft": 8558.8,
+   "timestamp": "2021-07-28T20:15:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 3114.4,
+    "baseline": 2482.3
+   },
+   "id": 124
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 2,
+   "start": 44314,
+   "end": 44321,
+   "peak": 44314,
+   "duration_min": 8,
+   "md_ft": 8611.2,
+   "tvd_ft": 8609.2,
+   "timestamp": "2021-07-28T20:35:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 2340.0,
+    "baseline": 3186.5
+   },
+   "id": 125
+  },
+  {
+   "rule": "SPP_SPIKE",
+   "severity": 2,
+   "start": 44383,
+   "end": 44396,
+   "peak": 44383,
+   "duration_min": 14,
+   "md_ft": 8657.3,
+   "tvd_ft": 8655.3,
+   "timestamp": "2021-07-28T21:44:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 3175.9,
+    "baseline": 2532.9
+   },
+   "id": 126
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 3,
+   "start": 44402,
+   "end": 44410,
+   "peak": 44402,
+   "duration_min": 9,
+   "md_ft": 8705.9,
+   "tvd_ft": 8703.9,
+   "timestamp": "2021-07-28T22:03:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1822.1,
+    "baseline": 3114.4
+   },
+   "id": 127
+  },
+  {
+   "rule": "SPP_SPIKE",
+   "severity": 1,
+   "start": 44434,
+   "end": 44440,
+   "peak": 44434,
+   "duration_min": 7,
+   "md_ft": 8748.1,
+   "tvd_ft": 8746.1,
+   "timestamp": "2021-07-28T22:35:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 3347.8,
+    "baseline": 2758.9
+   },
+   "id": 128
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 2,
+   "start": 44453,
+   "end": 44460,
+   "peak": 44453,
+   "duration_min": 8,
+   "md_ft": 8801.2,
+   "tvd_ft": 8799.2,
+   "timestamp": "2021-07-28T22:54:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 2195.1,
+    "baseline": 3077.1
+   },
+   "id": 129
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 2,
+   "start": 44491,
+   "end": 44497,
+   "peak": 44491,
+   "duration_min": 7,
+   "md_ft": 8896.0,
+   "tvd_ft": 8893.9,
+   "timestamp": "2021-07-28T23:32:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 2339.8,
+    "baseline": 3198.0
+   },
+   "id": 130
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 3,
+   "start": 44529,
+   "end": 44540,
+   "peak": 44529,
+   "duration_min": 12,
+   "md_ft": 8991.7,
+   "tvd_ft": 8989.6,
+   "timestamp": "2021-07-29T00:10:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 2035.0,
+    "baseline": 3111.3
+   },
+   "id": 131
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 3,
+   "start": 44596,
+   "end": 44598,
+   "peak": 44596,
+   "duration_min": 3,
+   "md_ft": 9085.9,
+   "tvd_ft": 9083.7,
+   "timestamp": "2021-07-29T01:17:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 1507.1,
+    "baseline": 2929.0
+   },
+   "id": 132
+  },
+  {
+   "rule": "EFF_DECLINE",
+   "severity": 2,
+   "start": 44814,
+   "end": 44824,
+   "peak": 44814,
+   "duration_min": 11,
+   "md_ft": 9407.2,
+   "tvd_ft": 9404.7,
+   "timestamp": "2021-07-29T04:55:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "ROP / WOB",
+    "unit": "ft/h per klb",
+    "value": 2.7,
+    "baseline": 4.2
+   },
+   "id": 133
+  },
+  {
+   "rule": "SPP_DROP",
+   "severity": 1,
+   "start": 44895,
+   "end": 44906,
+   "peak": 44895,
+   "duration_min": 12,
+   "md_ft": 9496.4,
+   "tvd_ft": 9493.6,
+   "timestamp": "2021-07-29T06:16:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Standpipe pressure",
+    "unit": "psi",
+    "value": 2654.8,
+    "baseline": 3027.0
+   },
+   "id": 134
+  },
+  {
+   "rule": "OVERPULL",
+   "severity": 2,
+   "start": 44906,
+   "end": 44908,
+   "peak": 44906,
+   "duration_min": 3,
+   "md_ft": 9485.4,
+   "tvd_ft": 9482.6,
+   "timestamp": "2021-07-29T06:27:00",
+   "rig_state": 1,
+   "evidence": {
+    "channel": "Hook load",
+    "unit": "klbs",
+    "value": 231.6,
+    "baseline": 161.6
+   },
+   "id": 135
+  }
+ ]
+}
